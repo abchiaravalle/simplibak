@@ -1,0 +1,52 @@
+# ---- Secrets & credentials (NEVER commit) ----
+.env
+backend/.env
+*.env
+!.env.example
+!backend/.env.example
+backend/tokens.json
+tokens.json
+
+# ---- Captured data & databases ----
+clips/
+backend/clips/
+thumbnails/
+backend/thumbnails/
+*.db
+*.sqlite
+*.sqlite3
+backend/clips.db
+
+# ---- Media ----
+*.mp4
+*.jpg
+*.jpeg
+*.png
+!frontend/shield.svg
+!frontend/public/**
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---- Node / frontend build ----
+node_modules/
+dist/
+.vite/
+*.local
+
+# ---- Vendored auth helper (installed at runtime, not committed) ----
+simplisafe-python/
+
+# ---- Editor / OS cruft ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+ss-auth/

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+aiohttp
+pydantic
+apscheduler
+simplisafe-python
+python-dateutil
+sqlalchemy
+aiosqlite
